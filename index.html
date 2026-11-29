@@ -881,6 +881,7 @@
       rm.setAttribute("aria-label", (idx + 1) + "セット目を削除");
       rm.addEventListener("click", function () {
         currentSets.splice(idx, 1);
+        if (!currentSets.length) currentSets.push({ reps: null, weight: null });
         renderSetRows();
       });
 
